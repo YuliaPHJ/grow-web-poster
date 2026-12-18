@@ -1,0 +1,426 @@
+/* ОСНОВНЫЕ ЦВЕТА */
+
+body {
+  background: #b7ff00;
+}
+
+.shopping-block {
+  background: #b7ff00;
+}
+
+/* ЗАГОЛОВОК */
+
+.shopping-title {
+  background: #000000;
+  display: flex;
+  align-items: center;
+}
+
+.title-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+
+  color: #ff1685;
+  white-space: nowrap;
+}
+
+.title-track span {
+  flex-shrink: 0;
+}
+
+/* ТЕЛЕЖКИ */
+
+.cart {
+  width: 100%;
+  height: 145px;
+  padding: 0 5px;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+}
+
+/* СОЛНЦА */
+
+.suns-track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+}
+
+.suns-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 100%;
+}
+
+.suns-group img {
+  width: 158px;
+  height: 85px;
+  padding: 4px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* ВТОРОЙ БЛОК — ТЕКСТ */
+
+.bag-text {
+  position: absolute;
+  top: 12px;
+  left: 8px;
+  right: 4px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  font-family: Arial, sans-serif;
+  font-size: clamp(16px, 4.3vw, 28px);
+  line-height: 1.2;
+  font-weight: 900;
+
+  color: #080808;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.text-line {
+  width: 100%;
+  text-align: left;
+}
+
+.plastic-bag {
+  position: absolute;
+  width: 57%;
+  height: 82%;
+  left: 50%;
+  top: 50%;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ФОН */
+
+.furniture-block {
+  background: #b7ff00;
+}
+
+/* ИЗОБРАЖЕНИЯ ПРЕДМЕТОВ */
+
+.furniture-item img {
+  width: 92%;
+  height: 170px;
+
+  object-fit: contain;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  pointer-events: none;
+}
+
+/* ЧЕРНО-БЕЛОЕ СОСТОЯНИЕ */
+
+.furniture-item .item-bw {
+  opacity: 1;
+  transition: opacity 0.15s ease;
+}
+
+/* ЦВЕТНОЕ СОСТОЯНИЕ */
+
+.furniture-item .item-color {
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+/* НАВЕДЕНИЕ НА ЛЮБОЙ ПРЕДМЕТ */
+
+.furniture-item:hover .item-bw {
+  opacity: 0;
+}
+
+.furniture-item:hover .item-color {
+  opacity: 1;
+}
+
+/* ADD TO CART */
+
+.add-to-cart {
+  position: absolute;
+  top: calc(50% + 78px);
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: #ff1685;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 900;
+  white-space: nowrap;
+
+  opacity: 0;
+  z-index: 3;
+  transition: opacity 0.15s ease;
+  pointer-events: none;
+}
+
+.furniture-item:hover .add-to-cart {
+  opacity: 1;
+}
+
+/* СТРЕЛКИ */
+
+.arrows-track img {
+  height: 20px;
+  width: auto;
+  max-width: none;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+/* БЛОК АБСТРАКЦИЙ */
+
+.abstract-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  width: 100%;
+  padding: 40px 30px;
+  background: transparent;
+}
+
+.abstract-card {
+  width: 100%;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.abstract-animation {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: transparent;
+}
+
+.abstract-animation img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+}
+
+/* =================================
+   БЛОК 5 — ОПЛАТА
+================================= */
+
+/* Общая композиция: две равные колонки */
+
+.payment-block {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* =================================
+   ЛЕВАЯ ЧАСТЬ — АБСТРАКЦИЯ
+================================= */
+
+.payment-abstract-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 960 / 868;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.payment-abstract {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  margin: 0;
+}
+
+/* =================================
+   ПРАВАЯ ЧАСТЬ — ТЕРМИНАЛ
+================================= */
+
+.payment-terminal {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.payment-scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 960 / 868;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Кадры терминала */
+
+.payment-frame {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  margin: 0;
+  padding: 0;
+}
+
+/* =================================
+   СОСТОЯНИЕ ОПЛАЧЕНО
+================================= */
+
+.payment-paid {
+  position: absolute;
+  z-index: 6;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* =================================
+   ЗОНА НАВЕДЕНИЯ
+================================= */
+
+.payment-hotspot {
+  position: absolute;
+  z-index: 10;
+  left: 30%;
+  top: 20%;
+  width: 45%;
+  height: 78%;
+  cursor: pointer;
+}
+
+/* =================================
+   АДАПТИВ
+================================= */
+
+@media (max-width: 700px) {
+  .payment-block {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .payment-abstract-wrap,
+  .payment-scene {
+    width: 100%;
+    aspect-ratio: 960 / 868;
+  }
+}
+
+/* БЛОК 6 — ПРИНТЕР */
+
+.printer-block {
+  width: 100%;
+  margin-top: 70px;
+  margin-bottom: 100px;
+  overflow: visible;
+}
+
+.printer-scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1929 / 900;
+  overflow: hidden;
+}
+
+/* Принтер */
+
+.printer-image {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Область движения чека */
+
+.receipt-window {
+  position: absolute;
+  z-index: 2;
+  top: 25%;
+  left: 5%;
+  width: 90%;
+  height: 75%;
+  overflow: hidden;
+}
+
+/* Чек */
+
+.receipt {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.printer-block {
+  width: 100%;
+  margin-top: 70px;
+  margin-bottom: 100px;
+  overflow: visible;
+}
+
+.printer-scene {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1929 / 900;
+  overflow: visible;
+}
+
+.printer-image {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+.receipt {
+  position: absolute;
+  z-index: 1;
+  top: 42%;
+  left: 5.5%;
+  width: 89%;
+  height: auto;
+}

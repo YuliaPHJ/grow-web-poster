@@ -1,0 +1,386 @@
+/* БЕГУЩАЯ СТРОКА */
+
+.title-track {
+  animation: titleMove 4s linear infinite;
+}
+
+@keyframes titleMove {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* СОЛНЦА ЕДУТ НЕПРЕРЫВНО */
+
+.suns-track {
+  animation: sunsMove 3s linear infinite;
+}
+
+@keyframes sunsMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ЛЕВАЯ ТЕЛЕЖКА */
+
+.cart-left {
+  animation: leftCart 1.1s ease-in-out infinite;
+}
+
+@keyframes leftCart {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0);
+  }
+
+  25% {
+    transform: translateX(-13px) rotate(-6deg);
+  }
+
+  50% {
+    transform: translateX(8px) rotate(5deg);
+  }
+
+  75% {
+    transform: translateX(-8px) rotate(-4deg);
+  }
+}
+
+/* ЦЕНТРАЛЬНАЯ ТЕЛЕЖКА */
+
+.cart-center {
+  animation: centerCart 0.85s ease-in-out infinite;
+}
+
+@keyframes centerCart {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+
+  25% {
+    transform: translateY(-17px) rotate(-4deg);
+  }
+
+  50% {
+    transform: translateY(3px) rotate(5deg);
+  }
+
+  75% {
+    transform: translateY(-11px) rotate(-3deg);
+  }
+}
+
+/* ПРАВАЯ ТЕЛЕЖКА */
+
+.cart-right {
+  animation: rightCart 1.3s ease-in-out infinite;
+}
+
+@keyframes rightCart {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0);
+  }
+
+  25% {
+    transform: translateX(13px) rotate(6deg);
+  }
+
+  50% {
+    transform: translateX(-8px) rotate(-5deg);
+  }
+
+  75% {
+    transform: translateX(8px) rotate(4deg);
+  }
+}
+
+/* ПАКЕТ — КАЧАНИЕ ВЛЕВО И ВПРАВО */
+
+.plastic-bag {
+  animation: bagSway 1.8s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+
+@keyframes bagSway {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) rotate(-5deg);
+  }
+
+  50% {
+    transform: translate(-50%, -50%) rotate(5deg);
+  }
+}
+
+/* АКТИВНОЕ МЕРЦАНИЕ ТЕКСТА */
+
+.text-line {
+  opacity: 1;
+  animation: textFlash 0.85s steps(1, end) infinite;
+}
+
+.line-1 {
+  animation-delay: 0s;
+}
+.line-2 {
+  animation-delay: 0.12s;
+}
+.line-3 {
+  animation-delay: 0.24s;
+}
+.line-4 {
+  animation-delay: 0.36s;
+}
+.line-5 {
+  animation-delay: 0.48s;
+}
+.line-6 {
+  animation-delay: 0.6s;
+}
+.line-7 {
+  animation-delay: 0.72s;
+}
+
+@keyframes textFlash {
+  0%,
+  45% {
+    opacity: 1;
+  }
+
+  46%,
+  100% {
+    opacity: 0.15;
+  }
+}
+
+@keyframes textWave {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* БЫСТРОЕ ДВИЖЕНИЕ МЕБЕЛИ */
+
+/* МЕБЕЛЬ — БЫСТРОЕ ДВИЖЕНИЕ */
+
+.furniture-track {
+  animation: furnitureMove 1.67s linear infinite;
+  will-change: transform;
+}
+
+@keyframes furnitureMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ОСТАНОВКА ПРИ НАВЕДЕНИИ НА ПРЕДМЕТ */
+
+.furniture-window:has(.furniture-item:hover) .furniture-track {
+  animation-play-state: paused;
+}
+
+/* БЕСКОНЕЧНОЕ ДВИЖЕНИЕ СТРЕЛОК */
+
+.arrows-track {
+  display: flex;
+  width: max-content;
+  animation: arrowsMove 18s linear infinite;
+  will-change: transform;
+}
+
+@keyframes arrowsMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* АБСТРАКЦИИ */
+
+.abstract-animation {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.abstract-animation img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ЧЕТЫРЕ КАДРА МЕНЯЮТСЯ БЕСКОНЕЧНО */
+
+.abstract-animation .frame {
+  opacity: 0;
+  animation: abstractFrames 0.8s steps(1, end) infinite;
+}
+
+.abstract-animation .frame-1 {
+  animation-delay: 0s;
+}
+
+.abstract-animation .frame-2 {
+  animation-delay: -0.2s;
+}
+
+.abstract-animation .frame-3 {
+  animation-delay: -0.4s;
+}
+
+.abstract-animation .frame-4 {
+  animation-delay: -0.6s;
+}
+
+@keyframes abstractFrames {
+  0%,
+  24.99% {
+    opacity: 1;
+  }
+
+  25%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ПЯТЫЙ КАДР СКРЫТ */
+
+.abstract-animation .hover-frame {
+  opacity: 0;
+  z-index: 2;
+}
+
+/* ПРИ НАВЕДЕНИИ */
+
+.abstract-card:hover .frame {
+  animation-play-state: paused;
+  opacity: 0 !important;
+}
+
+.abstract-card:hover .hover-frame {
+  opacity: 1;
+}
+
+@keyframes abstractFrames {
+  0%,
+  24.99% {
+    opacity: 1;
+  }
+
+  25%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ОСТАНОВКА ПРИ НАВЕДЕНИИ */
+
+.abstract-card:hover .frame {
+  animation-play-state: paused;
+}
+
+/* =========================
+   АНИМАЦИЯ БЛОКА ОПЛАТЫ
+========================= */
+
+.payment-frame {
+  opacity: 0;
+  animation: paymentSequence 1.4s steps(1, end) infinite;
+}
+
+.frame-tk1 {
+  animation-delay: 0s;
+}
+.frame-tk2 {
+  animation-delay: -1.26s;
+}
+.frame-tk3 {
+  animation-delay: -1.12s;
+}
+.frame-tk4 {
+  animation-delay: -0.98s;
+}
+.frame-tk5 {
+  animation-delay: -0.84s;
+}
+.frame-tk6 {
+  animation-delay: -0.7s;
+}
+
+@keyframes paymentSequence {
+  0%,
+  9.99% {
+    opacity: 1;
+  }
+
+  10%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ЗОНА НАВЕДЕНИЯ НА КАРТУ */
+
+.payment-hotspot {
+  position: absolute;
+  z-index: 10;
+  left: 30%;
+  top: 20%;
+  width: 45%;
+  height: 78%;
+  cursor: pointer;
+}
+
+/* ОСТАНОВКА АНИМАЦИИ */
+
+.payment-scene:has(.payment-hotspot:hover) .payment-frame {
+  animation-play-state: paused;
+}
+
+/* ДВИЖЕНИЕ ЧЕКА */
+
+.receipt {
+  animation: receiptMove 5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes receiptMove {
+  0%,
+  10% {
+    transform: translateY(-100%);
+  }
+
+  35%,
+  65% {
+    transform: translateY(0);
+  }
+
+  90%,
+  100% {
+    transform: translateY(-100%);
+  }
+}

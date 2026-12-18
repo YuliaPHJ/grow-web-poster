@@ -1,0 +1,160 @@
+.poster {
+  width: 100%;
+  max-width: 633px;
+  margin: 0 auto;
+  container-type: inline-size;
+}
+.shopping-block {
+  position: relative;
+  width: 100%;
+  height: 245px;
+  overflow: hidden;
+}
+
+/* ЧЕРНАЯ ПОЛОСА */
+
+.shopping-title {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 55px;
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* СОЛНЦА */
+
+.suns-line {
+  position: absolute;
+  top: 115px;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* ТЕЛЕЖКИ */
+
+.carts-line {
+  position: absolute;
+  top: 55px;
+  left: 0;
+  width: 100%;
+  height: 160px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+
+  z-index: 2;
+  overflow: hidden;
+}
+
+/* ВТОРОЙ БЛОК */
+
+.bag-block {
+  width: 100%;
+  height: 292px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+
+.bag-left {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: #b7ff00;
+}
+
+.bag-right {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.bag-pattern {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* ТЕКСТ */
+
+.bag-text {
+  position: absolute;
+  inset: 12px 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 1;
+}
+
+/* ПАКЕТ */
+
+.plastic-bag {
+  position: absolute;
+  width: 57%;
+  height: 82%;
+  object-fit: contain;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* ТРЕТИЙ БЛОК */
+
+.furniture-block {
+  width: 100%;
+  height: 245px;
+  background: #b7ff00;
+  overflow: hidden;
+}
+
+.furniture-window {
+  width: 100%;
+  height: 205px;
+  overflow: hidden;
+}
+
+.furniture-track {
+  display: flex;
+  width: 200%;
+  height: 100%;
+}
+
+.furniture-group {
+  width: 50%;
+  height: 100%;
+  flex: 0 0 50%;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+}
+
+.furniture-item {
+  height: 185px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrows-window {
+  width: 100%;
+  height: 40px;
+  overflow: hidden;
+}
+
+.arrows-track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  align-items: center;
+}

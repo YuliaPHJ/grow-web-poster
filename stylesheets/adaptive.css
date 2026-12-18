@@ -1,0 +1,121 @@
+/* ==================================
+   ПРОПОРЦИОНАЛЬНОЕ МАСШТАБИРОВАНИЕ
+   БАЗОВАЯ ШИРИНА — 633 PX
+================================== */
+
+@media (min-width: 634px) {
+  .poster {
+    width: 100%;
+    max-width: none;
+  }
+
+  /* БЛОК 1 — SHOPPING DAY */
+
+  .shopping-block {
+    height: 38.7046cqw;
+  }
+
+  .shopping-title {
+    height: 8.6888cqw;
+  }
+
+  .title-track {
+    font-size: 7.583cqw;
+  }
+
+  .suns-line {
+    top: 18.167cqw;
+    height: 14.218cqw;
+  }
+
+  .suns-group img {
+    width: 24.96cqw;
+    height: 13.428cqw;
+    padding: 0.632cqw;
+  }
+
+  .carts-line {
+    top: 8.6888cqw;
+    height: 25.276cqw;
+  }
+
+  .cart {
+    height: 22.906cqw;
+    padding: 0 0.79cqw;
+  }
+
+  /* БЛОК 2 — ПАКЕТ */
+
+  .bag-block {
+    height: 46.129cqw;
+  }
+
+  .bag-text {
+    top: 1.896cqw;
+    left: 1.264cqw;
+    right: 0.632cqw;
+    gap: 0.79cqw;
+    font-size: 4.423cqw;
+  }
+
+  .plastic-bag {
+    width: 57%;
+    height: 82%;
+  }
+
+  /* БЛОК 3 — МЕБЕЛЬ */
+
+  .furniture-block {
+    height: 38.7046cqw;
+  }
+
+  .furniture-window {
+    height: 32.385cqw;
+  }
+
+  .furniture-item {
+    height: 29.226cqw;
+  }
+
+  .furniture-item img {
+    height: 26.856cqw;
+  }
+
+  .add-to-cart {
+    top: calc(50% + 12.322cqw);
+    font-size: 2.054cqw;
+  }
+
+  .arrows-window {
+    height: 6.319cqw;
+  }
+
+  .arrows-track img {
+    height: 3.159cqw;
+  }
+
+  /* БЛОК 4 — АБСТРАКЦИИ */
+
+  .abstract-section {
+    gap: 5.529cqw;
+    padding: 6.319cqw 4.739cqw;
+  }
+
+  /* БЛОК 5 — ОПЛАТА */
+
+  .payment-block {
+    gap: 0;
+  }
+
+  .payment-abstract-wrap,
+  .payment-scene {
+    width: 100%;
+  }
+
+  /* БЛОК 6 — ПРИНТЕР */
+
+  .printer-block {
+    margin-top: 11.06cqw;
+    margin-bottom: 15.798cqw;
+  }
+}
